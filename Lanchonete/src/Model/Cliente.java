@@ -1,38 +1,42 @@
 package Model;
 
 public class Cliente {
-      private String Hamburguer;
-      private String INgredientes;
+
+    private String Nome;
+    private String Sobrenome;
 
 
-      public Cliente(String Hamburguer, String Ingredientes) {
-            this.Hamburguer = Hamburguer;
-            this.Ingredientes = Ingredientes;
-      }
+    public Cliente( String nome,String sobrenome) {
+        Sobrenome = sobrenome;
+        Nome = nome;
+    }
 
-      public void hello(){
-      System.out.println("OLa mundo!");
-      }
-      public void Hello(){
-            System.out.println("Ola mundo!");
-      }
-      public void  Bye(){
-            System.out.println("Bye Bye Baby");
-      }
 
-      public String getNomeInteiro() {
-            return Nome + " " + sobrenome;
-      }
+    public void Hello(){
+        System.out.println("Olá Mundo!");
+    }
 
-      public void setNome(String nome) {
-            Nome = Nome;
-      }
+    public void Bye(){
+        System.out.println("Bye Bye baby!");
+    }
 
-      public String getSobrenome() {
-            return sobrenome;
-      }
+    public String getNomeInteiro(){
+        return Nome + " " + Sobrenome;
+    }
 
-      public void setSobrenome(String sobrenome) {
-            this.sobrenome = sobrenome;
-      }
+    public String getNome() {
+        return Nome;
+    }
+
+    public void setNome(String nome) {
+        Nome = nome;
+    }
+
+    public String getSobrenome() {
+        return Sobrenome;
+    }
+
+    public void setSobrenome(String sobrenome) {
+        this.Sobrenome = sobrenome;
+    }
 }
